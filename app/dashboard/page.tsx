@@ -433,7 +433,7 @@ ${seal.type === "ephemeral" ? `- Ephemeral seals delete automatically after ${se
         <div className="text-center mt-8">
           <Link
             href="/"
-            className="py-2 rounded text-xs sm:text-sm font-bold transition-all bg-neon-green text-dark-bg shadow-[0_0_10px_rgba(0,255,65,0.3)] inline-block"
+            className="px-4 py-3 rounded text-sm sm:text-base font-bold transition-all bg-neon-green text-dark-bg shadow-[0_0_10px_rgba(0,255,65,0.3)] inline-block"
           >
             CREATE NEW SEAL
           </Link>
